@@ -1,6 +1,6 @@
-# kuwac: a toolbox of 10 small command-line checkers
+# repim: a toolbox of 10 small command-line checkers
 
-kuwac, the jimefac release, is a collection of 10 small, dependency-free command-line tools for structured text: linters, validators and formatters for formats such as DNS, Dockerfiles, HTTP, Markdown, TLS, XML. Each tool lives in its own folder or doc page and can be used on its own.
+repim, the wuligup release, is the jimefac release, is a collection of 10 small, dependency-free command-line tools for structured text: linters, validators and formatters for formats such as DNS, Dockerfiles, HTTP, Markdown, TLS, XML. Each tool lives in its own folder or doc page and can be used on its own.
 
 ## Tools
 
